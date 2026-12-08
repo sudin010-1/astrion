@@ -1,0 +1,14 @@
+:root {
+  color-scheme:dark;
+  --bg:#090e12;
+  --panel:#10191f;
+  --line:#253740;
+  --ink:#e8f0f1;
+  --muted:#a5b7bf;
+  --cyan:#9bd9db;
+  --amber:#f0c78d;
+  --rail:166px;
+  --sans:"Segoe UI",Arial,sans-serif;
+  --display:Georgia,"Times New Roman",serif;
+  --mono:"Cascadia Mono",Consolas,monospace;
+}
